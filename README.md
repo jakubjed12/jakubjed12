@@ -1,16 +1,46 @@
-## Hi there 👋
 
-<!--
-**jakubjed12/jakubjed12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Jakub Franciszek Jędrysiak
 
-Here are some ideas to get you started:
+Applied Computer Science student at Wrocław University of Science and Technology.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently looking for an internship in **IT Help Desk** or **Junior Full-Stack Development**.
+
+---
+
+## Technologies
+
+**Programming & Backend**
+- Java 21
+- Spring Boot
+
+**Frontend**
+- React
+- Vite
+
+**Database & Infrastructure**
+- PostgreSQL
+- Docker
+
+**Systems & Networking**
+- Linux
+- Wireshark
+
+---
+
+## Projects
+
+### tutoring-system
+
+A full-stack tutoring platform that allows students to book tutoring sessions and tutors to manage their availability.
+
+The application provides separate workflows and functionality for two user roles:
+- **Student** – browse tutors and book tutoring sessions.
+- **Tutor** – manage availability and handle bookings.
+
+**Tech stack:** Java 21, Spring Boot, PostgreSQL, React, Vite.
+
+---
+
+## Contact
+
+- Email: jakubjed05@gmail.com

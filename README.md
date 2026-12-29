@@ -29,7 +29,7 @@ Currently looking for an internship in **IT Help Desk** or **Junior Full-Stack D
 
 ## Projects
 
-### tutoring-system
+### [Tutoring-System](https://github.com/jakubjed12/Tutoring-System)
 
 A full-stack tutoring platform that allows students to book tutoring sessions and tutors to manage their availability.
 
